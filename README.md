@@ -203,36 +203,33 @@ The frontend was developed collaboratively by the project team, while I independ
 
 ## 📸 Application Screenshots
 
-Add actual screenshots of the SevaGap application and technical work in the `images/` folder.
-
 ### 1. Main Dashboard
 
-![alt text](dashboard-1.png)
+![SevaGap Main Dashboard](images/dashboard.png)
 
 ### 2. Education Analytics
 
-![alt text](education.png)
+![Education Analytics](images/education.png)
 
 ### 3. Healthcare Analysis
 
-![alt text](healthcare.png)
+![Healthcare Analysis](images/healthcare.png)
 
 ### 4. Drinking Water Analysis
 
-![alt text](water.png)
+![Drinking Water Analysis](images/water.png)
 
 ### 5. Sanitation Analysis
 
-![alt text](sanitation.png)
+![Sanitation Analysis](images/sanitation.png)
 
 ### 6. Transportation Analysis
 
-![alt text](transportation.png)
-
+![Transportation Analysis](images/transportation.png)
 
 ### 7. Backend – FastAPI Swagger Documentation
 
-![alt text](backend-api.png)
+![FastAPI Backend Documentation](images/backend-api.png)
 
 ---
 
@@ -317,6 +314,13 @@ SevaGap_Nandurbar/
 ├── documentation/
 │
 ├── images/
+│   ├── dashboard.png
+│   ├── education.png
+│   ├── healthcare.png
+│   ├── water.png
+│   ├── sanitation.png
+│   ├── transportation.png
+│   └── backend-api.png
 │
 ├── .gitignore
 └── README.md

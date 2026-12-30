@@ -1,0 +1,84 @@
+Folder,Filename,Extension,Size_MB,Full_Path
+Raw Data,AnnexureA.pdf,.pdf,1.94,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\AnnexureA.pdf
+Raw Data,Gadchiroli.xlsx,.xlsx,0.03,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\Gadchiroli.xlsx
+Raw Data,hospital_directory.csv,.csv,9.86,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\hospital_directory.csv
+Raw Data,Maharashtra_LGD_Villages_Raw.csv,.csv,2.3,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\Maharashtra_LGD_Villages_Raw.csv
+Raw Data,Nagpur.xlsx,.xlsx,0.03,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\Nagpur.xlsx
+Raw Data,Nandurbar.xlsx,.xlsx,0.02,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\Nandurbar.xlsx
+Raw Data,Nandurbar_Road_Network_Raw.csv,.csv,2.12,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\Nandurbar_Road_Network_Raw.csv
+Raw Data,Nashik.xlsx,.xlsx,0.03,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\Nashik.xlsx
+Raw Data,Pune.xlsx,.xlsx,0.03,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\Pune.xlsx
+Raw Data,SevaGap_Water_FHTC_District_Summary_2026-10-18.csv,.csv,0.01,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\SevaGap_Water_FHTC_District_Summary_2026-10-18.csv
+Raw Data,Thane.xlsx,.xlsx,0.02,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\Thane.xlsx
+Raw Data,UDISE_Enrollment1_Maharashtra_2025_26_Raw.csv,.csv,62.97,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\UDISE_Enrollment1_Maharashtra_2025_26_Raw.csv
+Raw Data,UDISE_Enrollment2_Maharashtra_2025_26_Raw.csv,.csv,71.06,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\UDISE_Enrollment2_Maharashtra_2025_26_Raw.csv
+Raw Data,UDISE_Facility_Maharashtra_2025_26_Raw.csv,.csv,17.85,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\UDISE_Facility_Maharashtra_2025_26_Raw.csv
+Raw Data,UDISE_Profile1_Maharashtra_2025_26_Raw.csv,.csv,18.53,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\UDISE_Profile1_Maharashtra_2025_26_Raw.csv
+Raw Data,UDISE_Profile2_Maharashtra_2025_26_Raw.csv,.csv,4.67,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\UDISE_Profile2_Maharashtra_2025_26_Raw.csv
+Raw Data,UDISE_Safety_Maharashtra_2025_26_Raw.csv,.csv,5.28,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\UDISE_Safety_Maharashtra_2025_26_Raw.csv
+Raw Data,UDISE_Teacher_Maharashtra_2025_26_Raw.csv,.csv,8.68,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\raw\UDISE_Teacher_Maharashtra_2025_26_Raw.csv
+Processed Data,Nandurbar_Education_Cleaned.csv,.csv,1.04,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Education_Cleaned.csv
+Processed Data,Nandurbar_Education_Facility_Gap_By_Taluka.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Education_Facility_Gap_By_Taluka.csv
+Processed Data,Nandurbar_Education_Facility_Summary_By_Taluka.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Education_Facility_Summary_By_Taluka.csv
+Processed Data,Nandurbar_Healthcare_Address_Review.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Healthcare_Address_Review.csv
+Processed Data,Nandurbar_Healthcare_Data_Quality_Summary.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Healthcare_Data_Quality_Summary.csv
+Processed Data,Nandurbar_Healthcare_Data_Summary.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Healthcare_Data_Summary.csv
+Processed Data,Nandurbar_Healthcare_Location_Classified.csv,.csv,0.01,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Healthcare_Location_Classified.csv
+Processed Data,Nandurbar_Healthcare_Location_Review.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Healthcare_Location_Review.csv
+Processed Data,Nandurbar_Healthcare_Mapped_Facilities.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Healthcare_Mapped_Facilities.csv
+Processed Data,Nandurbar_Healthcare_Raw_Filtered.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Healthcare_Raw_Filtered.csv
+Processed Data,Nandurbar_Healthcare_Road_Proximity.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Healthcare_Road_Proximity.csv
+Processed Data,Nandurbar_Healthcare_Validated.csv,.csv,0.01,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Healthcare_Validated.csv
+Processed Data,Nandurbar_Road_Length_Summary_By_Category.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Road_Length_Summary_By_Category.csv
+Processed Data,Nandurbar_Road_Network.geojson,.geojson,4.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Road_Network.geojson
+Processed Data,Nandurbar_Road_Surface_Summary.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Road_Surface_Summary.csv
+Processed Data,Nandurbar_Sanitation_Block_Data_Extracted.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Sanitation_Block_Data_Extracted.csv
+Processed Data,Nandurbar_Sanitation_Summary_By_Block.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Sanitation_Summary_By_Block.csv
+Processed Data,Nandurbar_Sanitation_Summary_By_Taluka.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Sanitation_Summary_By_Taluka.csv
+Processed Data,Nandurbar_Six_Taluka_Integrated_Summary.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Six_Taluka_Integrated_Summary.csv
+Processed Data,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Six_Taluka_Relative_Gap_Index.csv
+Processed Data,Nandurbar_Village_Education_Summary.csv,.csv,0.07,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Village_Education_Summary.csv
+Processed Data,Nandurbar_Village_Master.csv,.csv,0.06,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\Nandurbar_Village_Master.csv
+Processed Data,SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,.csv,0.01,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv
+Processed Data,SevaGap_Nandurbar_Master_Feature_Set_6_Talukas_BACKUP.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\SevaGap_Nandurbar_Master_Feature_Set_6_Talukas_BACKUP.csv
+Processed Data,SevaGap_Nandurbar_Master_Feature_Set_6_Talukas_BEFORE_HEALTHCARE_FIX.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\data\processed\SevaGap_Nandurbar_Master_Feature_Set_6_Talukas_BEFORE_HEALTHCARE_FIX.csv
+Notebooks,01_Nandurbar_Data_Inventory.ipynb,.ipynb,2.57,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\notebooks\01_Nandurbar_Data_Inventory.ipynb
+Notebooks,01_Nandurbar_Data_Inventory_BEFORE_FINAL_SYNC_20261202_135020.ipynb,.ipynb,2.57,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\notebooks\01_Nandurbar_Data_Inventory_BEFORE_FINAL_SYNC_20261202_135020.ipynb
+Notebooks,01_Nandurbar_Data_Inventory_BEFORE_HEALTHCARE_FIX.ipynb,.ipynb,2.52,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\notebooks\01_Nandurbar_Data_Inventory_BEFORE_HEALTHCARE_FIX.ipynb
+Notebooks,01_Nandurbar_Data_Inventory_BEFORE_HEALTHCARE_PATH_FIX_20261202_152707.ipynb,.ipynb,2.57,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\notebooks\01_Nandurbar_Data_Inventory_BEFORE_HEALTHCARE_PATH_FIX_20261202_152707.ipynb
+Notebooks,01_Nandurbar_Data_Inventory_BEFORE_PATH_FIX_20261202_152351.ipynb,.ipynb,2.57,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\notebooks\01_Nandurbar_Data_Inventory_BEFORE_PATH_FIX_20261202_152351.ipynb
+Notebooks,01_Nandurbar_Data_Inventory_BEFORE_SELF_CONTAINED_CLEANUP_20261202_182009.ipynb,.ipynb,2.57,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\notebooks\01_Nandurbar_Data_Inventory_BEFORE_SELF_CONTAINED_CLEANUP_20261202_182009.ipynb
+Documentation,01_Project_File_Inventory.csv,.csv,0.01,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\documentation\01_Project_File_Inventory.csv
+Documentation,02_Nandurbar_Taluka_Village_Summary.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\documentation\02_Nandurbar_Taluka_Village_Summary.csv
+Documentation,Nandurbar_Education_Indicator_Codebook.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\documentation\Nandurbar_Education_Indicator_Codebook.csv
+Documentation,Nandurbar_Sanitation_Data_Quality_Report.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\documentation\Nandurbar_Sanitation_Data_Quality_Report.csv
+Reports,Nandurbar_Drinking_Water_Findings.txt,.txt,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\Nandurbar_Drinking_Water_Findings.txt
+Reports,Nandurbar_Healthcare_Findings.txt,.txt,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\Nandurbar_Healthcare_Findings.txt
+Reports,Nandurbar_Multi_Module_Integration_Report.txt,.txt,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\Nandurbar_Multi_Module_Integration_Report.txt
+Reports,Nandurbar_Sanitation_Findings.txt,.txt,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\Nandurbar_Sanitation_Findings.txt
+Reports,Nandurbar_Transportation_And_Healthcare_Proximity_Report.txt,.txt,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\Nandurbar_Transportation_And_Healthcare_Proximity_Report.txt
+Reports,SevaGap_Backend_Frontend_Handoff_Bundle.json,.json,0.36,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\SevaGap_Backend_Frontend_Handoff_Bundle.json
+Reports,SevaGap_Backend_Frontend_Handoff_Bundle_BACKUP.json,.json,0.36,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\SevaGap_Backend_Frontend_Handoff_Bundle_BACKUP.json
+Reports,SevaGap_Backend_Frontend_Handoff_Bundle_BEFORE_FINAL_SYNC_20261202_134521.json,.json,0.43,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\SevaGap_Backend_Frontend_Handoff_Bundle_BEFORE_FINAL_SYNC_20261202_134521.json
+Reports,SevaGap_Backend_Frontend_Handoff_Bundle_BEFORE_HEALTHCARE_FIX.json,.json,0.43,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\SevaGap_Backend_Frontend_Handoff_Bundle_BEFORE_HEALTHCARE_FIX.json
+Reports,SevaGap_Backend_Frontend_Schema_Dictionary.csv,.csv,0.02,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\SevaGap_Backend_Frontend_Schema_Dictionary.csv
+Reports,SevaGap_Final_Analytical_Findings.txt,.txt,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\SevaGap_Final_Analytical_Findings.txt
+Reports,SevaGap_Frontend_Backend_Data_Integration_Checklist.txt,.txt,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\SevaGap_Frontend_Backend_Data_Integration_Checklist.txt
+Reports,SevaGap_Frontend_Backend_Data_Integration_Checklist_BEFORE_HEALTHCARE_FIX.txt,.txt,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\SevaGap_Frontend_Backend_Data_Integration_Checklist_BEFORE_HEALTHCARE_FIX.txt
+Reports,SevaGap_Generated_Artifacts_Manifest.csv,.csv,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\SevaGap_Generated_Artifacts_Manifest.csv
+Reports,SevaGap_Integration_Checklist_BEFORE_ROAD_FIX_20261202_134657.txt,.txt,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\SevaGap_Integration_Checklist_BEFORE_ROAD_FIX_20261202_134657.txt
+Reports,SevaGap_Master_Feature_Schema.csv,.csv,0.01,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\SevaGap_Master_Feature_Schema.csv
+Reports,SevaGap_Master_Feature_Schema_BACKUP.csv,.csv,0.01,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\SevaGap_Master_Feature_Schema_BACKUP.csv
+Reports,SevaGap_Master_Feature_Schema_BEFORE_HEALTHCARE_FIX.csv,.csv,0.01,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\SevaGap_Master_Feature_Schema_BEFORE_HEALTHCARE_FIX.csv
+Reports,SEVAGAP_TEAM_HANDOFF_README.md,.md,0.0,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\reports\SEVAGAP_TEAM_HANDOFF_README.md
+Visualizations,Drinking_Water_Coverage_By_Habitation.png,.png,0.1,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\visualizations\Drinking_Water_Coverage_By_Habitation.png
+Visualizations,Drinking_Water_Household_Distribution.png,.png,0.11,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\visualizations\Drinking_Water_Household_Distribution.png
+Visualizations,Education_Facility_Availability_By_Taluka.png,.png,0.15,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\visualizations\Education_Facility_Availability_By_Taluka.png
+Visualizations,Education_Facility_Gap_Heatmap_By_Taluka.png,.png,0.21,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\visualizations\Education_Facility_Gap_Heatmap_By_Taluka.png
+Visualizations,Nandurbar_Road_Network_Length_By_Category.png,.png,0.19,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\visualizations\Nandurbar_Road_Network_Length_By_Category.png
+Visualizations,Nandurbar_Road_Network_Map.png,.png,1.23,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\visualizations\Nandurbar_Road_Network_Map.png
+Visualizations,Nandurbar_Six_Taluka_Education_Comparison.png,.png,0.26,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\visualizations\Nandurbar_Six_Taluka_Education_Comparison.png
+Visualizations,Nandurbar_Six_Taluka_Relative_Gap_Index.png,.png,0.22,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\visualizations\Nandurbar_Six_Taluka_Relative_Gap_Index.png
+Visualizations,Nandurbar_Six_Taluka_Sanitation_Comparison.png,.png,0.26,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\visualizations\Nandurbar_Six_Taluka_Sanitation_Comparison.png
+Visualizations,Nandurbar_Villages_School_Match_By_Taluka.png,.png,0.16,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\visualizations\Nandurbar_Villages_School_Match_By_Taluka.png
+Visualizations,Sanitation_Coverage_By_Taluka.png,.png,0.15,C:\Users\suraj\OneDrive\Desktop\SevaGap_Nandurbar\visualizations\Sanitation_Coverage_By_Taluka.png

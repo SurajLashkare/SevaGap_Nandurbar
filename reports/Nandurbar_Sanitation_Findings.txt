@@ -1,0 +1,27 @@
+
+SEVAGAP - NANDURBAR DISTRICT
+SANITATION DATA ANALYSIS
+
+1. Dataset Overview
+- Geographic coverage: Six talukas of Nandurbar district.
+- Records: Six taluka-level records.
+- Missing values: Zero across all 18 columns.
+
+2. Key Findings
+- All six talukas report 100% Phase-I household toilet coverage.
+- All six talukas report 100% Phase-II IHHL coverage.
+- Phase-I uncovered households are reported as zero.
+- Combined household calculation differences are zero.
+- Shahada reports two self-funded IHHLs.
+
+3. Data Limitations
+- Data is available at taluka/block level, not village level.
+- Reported coverage does not independently verify toilet functionality.
+- Actual toilet usage and maintenance information is not available.
+- Household-level accessibility cannot be determined from this dataset.
+
+4. Conclusion
+The available sanitation dataset reports 100% Phase-I and
+Phase-II coverage across all six talukas. However, additional
+village-level and functionality data would be required to
+evaluate actual sanitation accessibility more accurately.

@@ -1,0 +1,54 @@
+dataset_label,file_name,row_count,column_name,dtype,null_count,sample_value
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,taluka,object,0,Akrani
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,total_villages,int64,0,167
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,villages_with_matched_school,int64,0,88
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,villages_without_matched_school,int64,0,79
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,village_matched_schools,int64,0,309
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,total_schools,int64,0,332
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,electricity_gap_count,int64,0,213
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,electricity_gap_pct,float64,0,64.16
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,road_gap_count,int64,0,61
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,road_gap_pct,float64,0,18.37
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,ramps_gap_count,int64,0,79
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,ramps_gap_pct,float64,0,23.8
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,library_gap_count,int64,0,51
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,library_gap_pct,float64,0,15.36
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,playground_gap_count,int64,0,187
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,playground_gap_pct,float64,0,56.33
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,internet_gap_count,int64,0,287
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,internet_gap_pct,float64,0,86.45
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,packaged_water_gap_count,int64,0,327
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,packaged_water_gap_pct,float64,0,98.49
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,Total_Households_Phase_I,float64,0,27682.0
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,Total_Coverage_Phase_I,int64,0,27682
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,Phase_I_Coverage_Percentage,float64,0,100.0
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,Phase_I_Uncovered_Households,float64,0,0.0
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,Total_Households_Phase_II,float64,0,3847.0
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,IHHL_Reported_Phase_II,float64,0,3847.0
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,Self_Funded_IHHL,int64,0,0
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,Total_Households_Including_Self_Funded,int64,0,31529
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,Coverage_Including_Self_Funded,int64,0,31529
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,Combined_Total_Difference,float64,0,0.0
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,Phase_II_Coverage_Percentage,float64,0,100.0
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,unmatched_village_pct,float64,0,47.3054
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,unmatched_village_pct_minmax,float64,0,1.0
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,electricity_gap_pct_minmax,float64,0,1.0
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,internet_gap_pct_minmax,float64,0,1.0
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,road_gap_pct_minmax,float64,0,1.0
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,mean_measured_gap_index_0_to_1,float64,0,1.0
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,relative_rank_1_highest_gap,int64,0,1
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,healthcare_taluka_assigned_records,int64,0,0
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,healthcare_district_total_records,int64,0,16
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,healthcare_district_mapped_coords_count,int64,0,4
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,healthcare_granularity,object,0,District-level healthcare dataset (16 records; 0 assigned to talukas; 4 records with coordinates used for preliminary road-proximity analysis)
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,transport_district_total_road_km,float64,0,2501.46
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,transport_district_osm_segments,int64,0,7434
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,transport_granularity,object,0,District OSM line network (not split by taluka; no boundary 
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,water_district_habitations,int64,0,3009
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,water_district_households,int64,0,361645
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,water_district_reported_coverage_pct,float64,0,68.65
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,water_granularity,object,0,District-level summary only (no taluka/village split)
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,sanitation_granularity,object,0,Taluka/Block administrative reported figures
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,education_granularity,object,0,Village-matched rural + taluka school facility indicators
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,intervention_priority_tier,object,0,High Priority
+Master Feature Set (6 Talukas),SevaGap_Nandurbar_Master_Feature_Set_6_Talukas.csv,6,population_data_vintage_note,object,0,Census 2011 baseline only (no newer official census series a

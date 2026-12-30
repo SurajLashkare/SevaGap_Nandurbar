@@ -1,0 +1,144 @@
+dataset_label,file_name,row_count,column_name,dtype,null_count,sample_value,dataset_scope_note
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,taluka,object,0,Akkalkuwa,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,total_villages,int64,0,193,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,villages_with_matched_school,int64,0,180,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,villages_without_matched_school,int64,0,13,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,village_matched_schools,int64,0,411,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,total_schools,int64,0,411,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,electricity_gap_count,int64,0,218,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,electricity_gap_pct,float64,0,53.04,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,road_gap_count,int64,0,66,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,road_gap_pct,float64,0,16.06,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,ramps_gap_count,int64,0,99,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,ramps_gap_pct,float64,0,24.09,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,library_gap_count,int64,0,82,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,library_gap_pct,float64,0,19.95,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,playground_gap_count,int64,0,148,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,playground_gap_pct,float64,0,36.01,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,internet_gap_count,int64,0,250,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,internet_gap_pct,float64,0,60.83,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,packaged_water_gap_count,int64,0,404,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,packaged_water_gap_pct,float64,0,98.3,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,Total_Households_Phase_I,float64,0,48344.0,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,Total_Coverage_Phase_I,int64,0,48344,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,Phase_I_Coverage_Percentage,float64,0,100.0,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,Phase_I_Uncovered_Households,float64,0,0.0,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,Total_Households_Phase_II,float64,0,6326.0,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,IHHL_Reported_Phase_II,float64,0,6326.0,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,Self_Funded_IHHL,int64,0,0,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,Total_Households_Including_Self_Funded,int64,0,54670,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,Coverage_Including_Self_Funded,int64,0,54670,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,Combined_Total_Difference,float64,0,0.0,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Integrated Summary,Nandurbar_Six_Taluka_Integrated_Summary.csv,6,Phase_II_Coverage_Percentage,float64,0,100.0,"Taluka-level baseline across villages, education gaps, and sanitation"
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,taluka,object,0,Akrani,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,total_villages,int64,0,167,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,villages_with_matched_school,int64,0,88,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,villages_without_matched_school,int64,0,79,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,village_matched_schools,int64,0,309,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,total_schools,int64,0,332,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,electricity_gap_count,int64,0,213,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,electricity_gap_pct,float64,0,64.16,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,road_gap_count,int64,0,61,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,road_gap_pct,float64,0,18.37,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,ramps_gap_count,int64,0,79,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,ramps_gap_pct,float64,0,23.8,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,library_gap_count,int64,0,51,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,library_gap_pct,float64,0,15.36,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,playground_gap_count,int64,0,187,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,playground_gap_pct,float64,0,56.33,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,internet_gap_count,int64,0,287,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,internet_gap_pct,float64,0,86.45,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,packaged_water_gap_count,int64,0,327,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,packaged_water_gap_pct,float64,0,98.49,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,Total_Households_Phase_I,float64,0,27682.0,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,Total_Coverage_Phase_I,int64,0,27682,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,Phase_I_Coverage_Percentage,float64,0,100.0,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,Phase_I_Uncovered_Households,float64,0,0.0,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,Total_Households_Phase_II,float64,0,3847.0,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,IHHL_Reported_Phase_II,float64,0,3847.0,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,Self_Funded_IHHL,int64,0,0,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,Total_Households_Including_Self_Funded,int64,0,31529,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,Coverage_Including_Self_Funded,int64,0,31529,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,Combined_Total_Difference,float64,0,0.0,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,Phase_II_Coverage_Percentage,float64,0,100.0,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,unmatched_village_pct,float64,0,47.3054,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,unmatched_village_pct_minmax,float64,0,1.0,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,electricity_gap_pct_minmax,float64,0,1.0,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,internet_gap_pct_minmax,float64,0,1.0,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,road_gap_pct_minmax,float64,0,1.0,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,mean_measured_gap_index_0_to_1,float64,0,1.0,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Six-Taluka Relative Gap Index,Nandurbar_Six_Taluka_Relative_Gap_Index.csv,6,relative_rank_1_highest_gap,int64,0,1,Taluka-level min-max normalized index across 4 measured school/village-match indicators
+Village Education Summary,Nandurbar_Village_Education_Summary.csv,955,districtcode,int64,0,486,955-village master joined with matched rural school counts (excludes 202 urban records)
+Village Education Summary,Nandurbar_Village_Education_Summary.csv,955,district_name,object,0,Nandurbar,955-village master joined with matched rural school counts (excludes 202 urban records)
+Village Education Summary,Nandurbar_Village_Education_Summary.csv,955,subdistrictcode,int64,0,3950,955-village master joined with matched rural school counts (excludes 202 urban records)
+Village Education Summary,Nandurbar_Village_Education_Summary.csv,955,taluka_name,object,0,Akkalkuwa,955-village master joined with matched rural school counts (excludes 202 urban records)
+Village Education Summary,Nandurbar_Village_Education_Summary.csv,955,villagecode,int64,0,525037,955-village master joined with matched rural school counts (excludes 202 urban records)
+Village Education Summary,Nandurbar_Village_Education_Summary.csv,955,villagenameenglish,object,0,Mahalpada,955-village master joined with matched rural school counts (excludes 202 urban records)
+Village Education Summary,Nandurbar_Village_Education_Summary.csv,955,villagelocalname,object,0,माहालपाडा,955-village master joined with matched rural school counts (excludes 202 urban records)
+Village Education Summary,Nandurbar_Village_Education_Summary.csv,955,matched_school_count,int64,0,2,955-village master joined with matched rural school counts (excludes 202 urban records)
+Village Education Summary,Nandurbar_Village_Education_Summary.csv,955,rural_urban_modes,float64,160,1.0,955-village master joined with matched rural school counts (excludes 202 urban records)
+Village Education Summary,Nandurbar_Village_Education_Summary.csv,955,has_matched_school_record,bool,0,True,955-village master joined with matched rural school counts (excludes 202 urban records)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Sr_No,int64,0,18089,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Location_Coordinates,object,12,"21.5450142, 74.4725287",16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Location,object,0,"Kulkarni Hospita,Dongargaon Road, Shahada",16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Hospital_Name,object,0,Kulkarni Hospital,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Hospital_Category,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Hospital_Care_Type,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Discipline_Systems_of_Medicine,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Address_Original_First_Line,object,0,"Kulkarni Hospita,Dongargaon Road, Shahada",16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,State,object,0,Maharashtra,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,District,object,0,Nandurbar,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Subdistrict,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Pincode,int64,0,425409,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Telephone,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Mobile_Number,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Emergency_Num,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Ambulance_Phone_No,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Bloodbank_Phone_No,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Foreign_pcare,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Tollfree,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Helpline,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Hospital_Fax,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Hospital_Primary_Email_Id,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Hospital_Secondary_Email_Id,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Website,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Specialties,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Facilities,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Accreditation,float64,0,0.0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Hospital_Regis_Number,float64,0,0.0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Registeration_Number_Scan,float64,0,0.0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Nodal_Person_Info,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Nodal_Person_Tele,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Nodal_Person_Email_Id,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Town,float64,0,0.0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Subtown,float64,0,0.0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Village,float64,0,0.0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Establised_Year,float64,0,0.0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Ayush,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Miscellaneous_Facilities,float64,0,0.0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Number_Doctor,float64,0,0.0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Num_Mediconsultant_or_Expert,float64,0,0.0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Total_Num_Beds,int64,0,0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Number_Private_Wards,float64,0,0.0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Num_Bed_for_Eco_Weaker_Sec,float64,0,0.0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Empanelment_or_Collaboration_with,float64,0,0.0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Emergency_Services,float64,0,0.0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,Tariff_Range,float64,0,0.0,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,State_ID,int64,0,27,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,District_ID,int64,0,497,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,latitude,float64,12,21.5450142,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,longitude,float64,12,74.4725287,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,has_coordinates,bool,0,False,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Validated,Nandurbar_Healthcare_Validated.csv,16,coordinate_review_flag,object,0,Missing coordinates,16 validated healthcare records (only 4 have valid coordinates)
+Healthcare Road Proximity,Nandurbar_Healthcare_Road_Proximity.csv,4,Hospital_Name,object,0,Radha Clinic,Nearest OSM road distance for the 4 mapped healthcare facilities only
+Healthcare Road Proximity,Nandurbar_Healthcare_Road_Proximity.csv,4,provisional_location,object,0,Shahada,Nearest OSM road distance for the 4 mapped healthcare facilities only
+Healthcare Road Proximity,Nandurbar_Healthcare_Road_Proximity.csv,4,Pincode,int64,0,425409,Nearest OSM road distance for the 4 mapped healthcare facilities only
+Healthcare Road Proximity,Nandurbar_Healthcare_Road_Proximity.csv,4,latitude,float64,0,21.5450142,Nearest OSM road distance for the 4 mapped healthcare facilities only
+Healthcare Road Proximity,Nandurbar_Healthcare_Road_Proximity.csv,4,longitude,float64,0,74.4725287,Nearest OSM road distance for the 4 mapped healthcare facilities only
+Healthcare Road Proximity,Nandurbar_Healthcare_Road_Proximity.csv,4,coordinate_review_flag,object,0,Within preliminary range,Nearest OSM road distance for the 4 mapped healthcare facilities only
+Healthcare Road Proximity,Nandurbar_Healthcare_Road_Proximity.csv,4,approx_nearest_road_km,float64,0,11.5083,Nearest OSM road distance for the 4 mapped healthcare facilities only
+Healthcare Road Proximity,Nandurbar_Healthcare_Road_Proximity.csv,4,nearest_road_class,object,0,Village road,Nearest OSM road distance for the 4 mapped healthcare facilities only
+Road Length By Category,Nandurbar_Road_Length_Summary_By_Category.csv,8,road_class,object,0,Village road,"District-wide OSM road network summary by highway category (2,501.46 km total)"
+Road Length By Category,Nandurbar_Road_Length_Summary_By_Category.csv,8,Road_Segment_Count,int64,0,5998,"District-wide OSM road network summary by highway category (2,501.46 km total)"
+Road Length By Category,Nandurbar_Road_Length_Summary_By_Category.csv,8,Total_Length_KM,float64,0,1322.96,"District-wide OSM road network summary by highway category (2,501.46 km total)"
+Road Length By Category,Nandurbar_Road_Length_Summary_By_Category.csv,8,Average_Length_KM,float64,0,0.221,"District-wide OSM road network summary by highway category (2,501.46 km total)"

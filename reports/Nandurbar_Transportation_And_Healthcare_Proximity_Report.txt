@@ -1,0 +1,25 @@
+SEVAGAP – NANDURBAR DISTRICT (LGD 486)
+TRANSPORTATION & HEALTHCARE ROAD-PROXIMITY INTERIM REPORT
+Generated on: 2026-11-24 22:34:44
+=================================================================
+
+1. ROAD NETWORK OVERVIEW (OSM-DERIVED DATASET)
+- Total mapped road segments: 7,434 (0 duplicate rows)
+- Total mapped road length: 2,501.46 km
+- Geometry types: 7,420 LineString and 14 MultiLineString (0 missing)
+- Geometry validity: 7,434 valid, 0 invalid, 0 empty, 0 zero-length
+- Coordinate extent: Lon 73.9447535 to 74.5067010; Lat 21.2204826 to 21.5123643
+- Surface reporting: 643 Sealed (8.65%), 6,790 Not Reported (91.34%), 1 'yes' / Unclear (0.01%)
+
+2. HEALTHCARE FACILITY NEAREST MAPPED ROAD PROXIMITY (n = 4 MAPPED FACILITIES)
+- Radha Clinic (Shahada, Pin 425409): 11.5083 km to nearest mapped segment (Village road)
+- Sushrut Nursing Home (Shahada, Pin 425409): 11.9404 km to nearest mapped segment (Village road)
+- Madhuram Eye Hospital (Nandurbar, Pin 425412): 0.0009 km to nearest mapped segment (Village road)
+- Nandurbar Hospital Pvt Ltd (Nandurbar, Pin 425412): 0.0073 km to nearest mapped segment (Village road)
+
+3. KEY LIMITATIONS & DATA NOTES
+- Road dataset is derived from OSM-based data, not an independently verified government road inventory.
+- No official Nandurbar district, taluka, or village polygon boundary file is currently in the project folders.
+- Nandurbar_Village_Master.csv contains 955 villages with administrative codes/names, but no coordinates.
+- Only 4 of 16 healthcare records have validated coordinates; village-level healthcare access is not yet established.
+- Straight-line distance to nearest mapped road does not measure actual travel time or road quality.

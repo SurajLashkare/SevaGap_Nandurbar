@@ -1,0 +1,33 @@
+
+SEVAGAP - NANDURBAR DISTRICT
+DRINKING WATER DATA ANALYSIS
+
+1. Dataset Overview
+- Geographic level: District-level.
+- Total habitations: 3,009.
+- Non-PWS habitations: 10.
+- Habitations across six coverage categories: 2,999.
+- Households represented in six coverage categories: 361,645.
+- Total reported connections: 248,313.
+
+2. Key Findings
+- 889 habitations (29.54%) are in the 0% coverage category.
+- 1,079 habitations (35.86%) are in the 100% coverage category.
+- 32,607 households are represented in the 0% category.
+- 145,000 households are represented in the 100% category.
+- The household distribution across the six categories totals 100%.
+
+3. Data Limitations
+- Data is available only at district level.
+- Taluka-wise and village-wise coverage is unavailable.
+- The 10 non-PWS habitations are outside the six coverage categories.
+- Reported connections do not independently verify continuity,
+  quality, reliability, or actual household access.
+- The data cannot identify the specific villages with coverage gaps.
+
+4. Conclusion
+The district-level data shows variation in reported drinking-water
+coverage across habitations. A considerable number of habitations
+are in the zero-coverage category, while another substantial group
+is reported at full coverage. More detailed village-level data is
+required to identify local accessibility gaps.

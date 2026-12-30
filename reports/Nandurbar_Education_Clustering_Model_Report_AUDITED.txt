@@ -1,0 +1,191 @@
+
+SEVAGAP
+NANDURBAR DISTRICT
+VILLAGE-LEVEL EDUCATION INFRASTRUCTURE CLUSTERING
+FINAL AUDITED MODEL REPORT
+======================================================================
+
+1. PROJECT OBJECTIVE
+----------------------------------------------------------------------
+
+The objective is to group villages with matched education records
+according to their education infrastructure availability.
+
+K-Means clustering was used for exploratory infrastructure-gap
+profiling. The model does not predict future infrastructure conditions
+and does not establish official government classifications.
+
+2. DATASET SUMMARY
+----------------------------------------------------------------------
+
+Total village records in master dataset: 955
+Villages with matched education records: 795
+Villages without matched education records: 160
+Classification coverage: 83.25%
+
+The 160 unmatched villages were retained in the final dataset but
+left unclassified. Missing education records must not be interpreted
+as zero infrastructure.
+
+3. SELECTED MODEL FEATURES
+----------------------------------------------------------------------
+
+The following six village-level indicators were used:
+
+- all_weather_road_pct
+- ramps_available_pct
+- library_available_pct
+- playground_available_pct
+- internet_available_pct
+- electricity_available_pct
+
+Feature values represent percentages derived from matched rural
+school records.
+
+Identifiers, village names and taluka names were not used as
+clustering inputs.
+
+4. MODEL CONFIGURATION
+----------------------------------------------------------------------
+
+Algorithm: K-Means
+Number of clusters: 3
+Feature scaling: StandardScaler
+Random state: 42
+n_init: 20
+Input villages: 795
+Input features: 6
+
+5. MODEL QUALITY AND REPRODUCIBILITY
+----------------------------------------------------------------------
+
+Silhouette score: 0.3196
+Inertia: 3048.1417
+
+Two independent model runs produced identical assignments.
+Adjusted Rand Index between repeated runs: 1.0000.
+
+Cluster sizes reproduced:
+cluster_id
+0    489
+1     46
+2    260
+
+The silhouette score indicates moderate cluster separation.
+The model is intended for exploratory analysis rather than
+predictive classification.
+
+6. CLUSTER DISTRIBUTION
+----------------------------------------------------------------------
+
+Cluster 0: 489 villages (61.51%) - Relatively Strong Infrastructure
+Cluster 1: 46 villages (5.79%) - Lower Infrastructure Availability
+Cluster 2: 260 villages (32.70%) - Basic Infrastructure with Digital and Facility Gaps
+
+7. CLUSTER-WISE INFRASTRUCTURE MEANS
+----------------------------------------------------------------------
+
+            all_weather_road_pct  ramps_available_pct  library_available_pct  playground_available_pct  internet_available_pct  electricity_available_pct
+cluster_id                                                                                                                                               
+0                          98.88                96.73                  95.80                     91.59                   71.09                      83.97
+1                          22.68                52.33                  56.75                     40.91                   23.93                      26.34
+2                          94.21                89.58                  82.69                     46.26                   18.39                      31.02
+
+8. CLUSTER-WISE INFRASTRUCTURE MEDIANS
+----------------------------------------------------------------------
+
+            all_weather_road_pct  ramps_available_pct  library_available_pct  playground_available_pct  internet_available_pct  electricity_available_pct
+cluster_id                                                                                                                                               
+0                          100.0                100.0                 100.00                    100.00                   100.0                     100.00
+1                            0.0                 50.0                  58.33                     31.11                     0.0                       0.00
+2                          100.0                100.0                 100.00                     50.00                     0.0                       7.14
+
+9. BELOW-OVERALL-MEAN INFRASTRUCTURE ANALYSIS
+----------------------------------------------------------------------
+
+The following percentages indicate the share of villages within
+each cluster whose indicator value is below the overall mean
+among the 795 matched villages.
+
+Overall feature means:
+all_weather_road_pct         92.95
+ramps_available_pct          91.82
+library_available_pct        89.25
+playground_available_pct     73.83
+internet_available_pct       51.13
+electricity_available_pct    63.32
+
+cluster_id                     0      1      2
+feature                                       
+all_weather_road_pct        3.48  97.83  18.46
+electricity_available_pct  17.18  84.78  78.85
+internet_available_pct     33.54  80.43  87.31
+library_available_pct      10.84  56.52  28.46
+playground_available_pct   12.68  65.22  66.54
+ramps_available_pct         9.41  69.57  25.00
+
+10. SENSITIVITY ANALYSIS
+----------------------------------------------------------------------
+
+A separate k=3 model was fitted after excluding villages with only
+one recorded school.
+
+Original sample: 795 villages
+Restricted sample: 427 villages
+Excluded one-school villages: 368
+Original silhouette: 0.3196
+Restricted silhouette: 0.3030
+Adjusted Rand Index on retained villages: 0.8379
+
+The results indicate strong assignment agreement between the
+original and restricted model, supporting reasonable robustness
+to this sample restriction.
+
+11. DESCRIPTIVE CLUSTER INTERPRETATION
+----------------------------------------------------------------------
+
+Cluster 0 - Relatively Strong Infrastructure:
+Generally stronger road, ramp, library and playground availability.
+Internet remains a relative gap for a portion of villages.
+
+Cluster 1 - Lower Infrastructure Availability:
+Lower average availability across several indicators, particularly
+road access, electricity and internet. This is the smallest cluster.
+
+Cluster 2 - Basic Infrastructure with Digital and Facility Gaps:
+Relatively stronger road, ramp and library availability, alongside
+weaker internet, electricity and playground indicators.
+
+These descriptions are analytical summaries, not official
+government classifications.
+
+12. IMPORTANT LIMITATIONS
+----------------------------------------------------------------------
+
+1. Only 795 of the 955 villages had matched education records.
+2. The 160 unmatched villages could not be classified.
+3. Education infrastructure indicators are based on available
+   school records and may not represent every facility in a village.
+4. Cluster IDs are arbitrary numerical labels.
+5. K-Means is sensitive to feature selection and scaling.
+6. A silhouette score of 0.3196 indicates moderate rather
+   than strong separation.
+7. The model is unsupervised and does not predict future outcomes.
+8. Results should not be interpreted as official service-access
+   rankings or verified village-level infrastructure assessments.
+
+13. FINAL DATASET
+----------------------------------------------------------------------
+
+Output file:
+Nandurbar_Village_Education_Clusters_AUDITED.csv
+
+Total rows: 955
+Classified rows: 795
+Unclassified rows: 160
+
+The final dataset retains all 955 village records.
+
+======================================================================
+END OF AUDITED MODEL REPORT
+======================================================================

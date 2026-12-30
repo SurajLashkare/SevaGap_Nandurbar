@@ -1,0 +1,118 @@
+SEVAGAP — NANDURBAR HEALTHCARE DATA FINDINGS
+AUDITED VERSION
+============================================================
+
+1. DATA SOURCE
+------------------------------------------------------------
+Source file: data/raw/hospital_directory.csv
+Source district filter: Nandurbar
+Original district records: 16
+
+The healthcare directory is a district-level source. Its
+administrative Subdistrict, Town and Village fields are
+not usable for these records because they contain zero
+or equivalent empty values.
+
+2. RECORD AND COORDINATE AVAILABILITY
+------------------------------------------------------------
+Total healthcare directory records: 16
+Records with coordinates: 4
+Records without coordinates: 12
+
+Percentage with coordinates:
+25.00%
+
+Percentage without coordinates:
+75.00%
+
+Only the four records with coordinates were included in
+the preliminary road-proximity analysis.
+
+3. ADDRESS-BASED PROVISIONAL LOCATION CLASSIFICATION
+------------------------------------------------------------
+Nandurbar: 10
+Shahada: 4
+Needs Verification: 2
+
+Coordinate availability by provisional location:
+
+Nandurbar:
+  Total records: 10
+  With coordinates: 3
+
+Shahada:
+  Total records: 4
+  With coordinates: 1
+
+Needs Verification:
+  Total records: 2
+  With coordinates: 0
+
+The classification is based on text in the source address.
+It is provisional and is not an official administrative
+taluka assignment.
+
+Important address-review observations:
+- Shreyas Accident and General Hospital has a 425409
+  pincode, but its address explicitly mentions Nandurbar.
+- Sushrut Nursing Home mentions both Shahada and Nandurbar.
+  It is provisionally classified as Nandurbar under the
+  conservative address-text classification rule.
+- Sudharshan Netralay has only Dongargaon Road in its
+  address and remains Needs Verification.
+- Children and General Hospital does not explicitly
+  identify Shahada or Nandurbar in its address and remains
+  Needs Verification.
+
+4. COORDINATE AND LOCATION LIMITATIONS
+------------------------------------------------------------
+Coordinates are present for four directory records.
+Their presence does not establish independent field
+verification or positional accuracy.
+
+The directory does not provide usable taluka, town or
+village administrative assignments for these records.
+
+The provisional town classification is derived from
+address descriptions and must not be presented as an
+official taluka-level healthcare inventory.
+
+5. COVERAGE AND INTERPRETATION LIMITATIONS
+------------------------------------------------------------
+The 16 records represent the records found in the supplied
+district directory, not necessarily every operational
+healthcare facility in Nandurbar district.
+
+The 12 records without coordinates cannot be included
+in the current coordinate-based road-proximity analysis.
+
+The four geocoded records must not be interpreted as the
+complete healthcare network.
+
+The data does not independently establish:
+- Facility operational status.
+- Availability of doctors, staff or services.
+- Bed capacity or service quality.
+- Emergency response capability.
+- Actual patient travel time or accessibility.
+- Complete district or taluka healthcare coverage.
+
+6. AUDIT CONCLUSION
+------------------------------------------------------------
+The source contains 16 Nandurbar healthcare
+directory records. Four have coordinates and twelve do not.
+
+Address-based classification gives 10 provisional Nandurbar
+records, 4 Shahada records and 2 records requiring
+verification.
+
+Only four facilities are currently available for
+preliminary road-proximity analysis.
+
+These findings describe the supplied directory data and
+must not be interpreted as a complete or field-verified
+healthcare accessibility assessment.
+
+============================================================
+END OF AUDITED HEALTHCARE FINDINGS
+============================================================

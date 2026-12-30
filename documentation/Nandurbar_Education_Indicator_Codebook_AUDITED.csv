@@ -1,0 +1,32 @@
+indicator,code,meaning,verification_status
+electricity_availability,1,Yes,Verified
+electricity_availability,2,No,Verified
+electricity_availability,3,"Yes, but not functional",Verified
+approachable_road,1,Yes - All-weather road,Verified
+approachable_road,2,No,Verified
+availability_ramps,1,Yes,Verified
+availability_ramps,2,No,Verified
+library_availability,1,Yes,Verified
+library_availability,2,No,Verified
+playground_available,1,Yes,Verified
+playground_available,2,No,Verified
+internet,1,Yes,Verified
+internet,2,No,Verified
+boundary_wall,1,Pucca,Verified
+boundary_wall,2,Pucca but broken,Verified
+boundary_wall,3,Barbed wire fencing,Verified
+boundary_wall,4,Hedges,Verified
+boundary_wall,5,No boundary wall,Verified
+boundary_wall,6,Others,Verified
+boundary_wall,7,Partial,Verified
+boundary_wall,8,Under construction,Verified
+pack_water_yn,1,Packaged/bottled water available,Provisional - field structure inferred
+pack_water_yn,2,Packaged/bottled water not available,Provisional - field structure inferred
+pack_water_fun_yn,1,Packaged/bottled water functional,Provisional - field structure inferred
+pack_water_fun_yn,2,"Not functional, or not applicable when unavailable",Provisional - field structure inferred
+rain_water_harvesting,1,Source code 1 - official meaning not independently confirmed,Raw-to-cleaned verified; meaning pending official source definition
+rain_water_harvesting,2,Source code 2 - official meaning not independently confirmed,Raw-to-cleaned verified; meaning pending official source definition
+rain_water_harvesting,3,Source code 3 - official meaning not independently confirmed,Raw-to-cleaned verified; meaning pending official source definition
+playground_alt_yn,1,Source code 1 - recorded for schools without their own playground,Raw-to-cleaned verified; conditional relationship verified; official label pending
+playground_alt_yn,2,Source code 2 - recorded for schools without their own playground,Raw-to-cleaned verified; conditional relationship verified; official label pending
+playground_alt_yn,9,Conditional code associated with schools reporting their own playground,"Raw-to-cleaned verified; 1,580/1,580 conditional matches; official label pending"

@@ -1,0 +1,137 @@
+SEVAGAP — NANDURBAR TRANSPORTATION AND
+HEALTHCARE ROAD-PROXIMITY REPORT
+AUDITED VERSION
+============================================================
+
+1. ROAD NETWORK SOURCE
+------------------------------------------------------------
+Source file: data/raw/Nandurbar_Road_Network_Raw/.csv
+Source type: OpenStreetMap-derived road network
+
+Original road records: 7434
+Total mapped road length: 2501.46 km
+
+Geometry inspection:
+LineString records: 7420
+MultiLineString records: 14
+
+The 14 MultiLineString records were expanded into their
+individual line components for the independent distance
+calculation. The calculation therefore processed 7,450
+individual line geometries from 7,434 source records.
+
+The mapped road network is not an official, field-verified
+government road inventory.
+
+2. ROAD NETWORK DATA LIMITATIONS
+------------------------------------------------------------
+The source contains incomplete road attributes, including
+missing road names, surface details and other metadata.
+
+OSM highway values are source classifications. Project
+road classes such as "Village road" are derived categories
+and should not be treated as official road designations.
+
+The mapped network may not contain every road or track.
+Missing mapped roads can affect nearest-road results.
+
+3. HEALTHCARE SOURCE
+------------------------------------------------------------
+Healthcare source: data/raw/hospital_directory.csv
+
+Nandurbar district records: 16
+Records with coordinates: 4
+Records without coordinates: 12
+
+Only four coordinate-bearing facilities are included in
+the proximity dataset:
+- Radha Clinic
+- Sushrut Nursing Home
+- Madhuram Eye Hospital
+- Nandurbar Hospital Pvt Ltd
+
+4. NEAREST ROAD-PROXIMITY VALIDATION
+------------------------------------------------------------
+The four processed facilities were independently compared
+against the complete parsed road geometry collection.
+
+The nearest ten road segments were inspected for each
+facility. The first-ranked segment was the minimum-distance
+segment in the independent calculation.
+
+Existing processed values and independent recalculations:
+
+Radha Clinic: existing=11.5083 km; independent recalculation=11.561594 km; difference=53.3 m; nearest class=Village road
+Sushrut Nursing Home: existing=11.9404 km; independent recalculation=11.996791 km; difference=56.4 m; nearest class=Village road
+Madhuram Eye Hospital: existing=0.0009 km; independent recalculation=0.000873 km; difference=0.0 m; nearest class=Village road
+Nandurbar Hospital Pvt Ltd: existing=0.0073 km; independent recalculation=0.007272 km; difference=0.0 m; nearest class=Village road
+
+The nearest road class for all four facilities is
+classified as Village road in the processed dataset.
+
+The two Shahada facilities independently select the same
+nearest source road segment (source index 7430). The next
+closest segment is source index 7431 for both facilities.
+
+5. DISTANCE METHODOLOGY AND INTERPRETATION
+------------------------------------------------------------
+The independent check used a local planar approximation
+to estimate point-to-line distances from facility
+coordinates to individual road segments.
+
+The independent calculation and existing processed
+distances show small differences. The original processed
+values have therefore been retained and are not silently
+replaced by the independent estimates.
+
+These are approximate straight-line distances to mapped
+road geometries.
+
+They are NOT:
+- Driving distances.
+- Walking distances.
+- Travel-time estimates.
+- Road-network route distances.
+- Measures of road condition or service quality.
+- Proof of practical healthcare accessibility.
+
+The two Shahada facilities have considerably larger
+nearest mapped road distances than the two Nandurbar
+facilities. Their selected segments were inspected and
+were the nearest among the parsed geometries. The results
+should nevertheless be treated as preliminary because
+OSM coverage and coordinate accuracy have not been
+independently field-verified.
+
+6. PROVISIONAL LOCATION LIMITATIONS
+------------------------------------------------------------
+Address-based provisional classification:
+Nandurbar: 10
+Shahada: 4
+Needs Verification: 2
+
+These are address-derived labels, not official taluka
+assignments. The original healthcare directory does not
+provide usable Subdistrict, Town or Village values.
+
+7. OVERALL INTERPRETATION
+------------------------------------------------------------
+The road network contains 7434 OSM-derived
+records with a total mapped length of 2501.46 km.
+
+Four of the sixteen healthcare directory records have
+coordinates and were included in preliminary proximity
+analysis.
+
+The nearest-segment selection was independently reproduced
+for all four facilities. Small differences between the
+existing and recalculated distances remain, reflecting
+calculation-method differences.
+
+The results provide preliminary geographic context only.
+They do not establish actual travel accessibility or
+complete healthcare coverage across Nandurbar district.
+
+============================================================
+END OF AUDITED TRANSPORTATION AND HEALTHCARE REPORT
+============================================================

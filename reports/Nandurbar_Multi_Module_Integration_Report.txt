@@ -1,0 +1,31 @@
+SEVAGAP – NANDURBAR DISTRICT (LGD CODE: 486)
+MULTI-MODULE DATA INTEGRATION & GRANULARITY SUMMARY REPORT
+Generated on: 2026-11-24 22:41:22
+======================================================================
+
+1. ADMINISTRATIVE BASELINE
+- District: Nandurbar, Maharashtra (LGD Code: 486)
+- Talukas: 6 (Akkalkuwa, Akrani, Nandurbar, Nawapur, Shahada, Taloda)
+- Master Village Dataset: 955 unique villages (0 missing values)
+
+2. SPATIAL GRANULARITY ACROSS THE FIVE PUBLIC-SERVICE MODULES
+- Education: 2,099 school records (1,897 matched to 795 villages; 160 villages have 0 matched records; 202 urban records without villagecode).
+- Healthcare: 16 validated records (only 4 with valid coordinates: 2 in Nandurbar, 2 in Shahada; 12 missing coordinates).
+- Sanitation: 6 taluka/block records (reported Phase-I and Phase-II IHHL coverage; not available at village level).
+- Drinking Water: District-level summary across 3,009 habitations and 361,645 households (~68.65% reported connections/households; not available at taluka or village level).
+- Transportation: 7,434 OSM-derived road line geometries totaling 2,501.46 km (0 invalid geometries; no official district/taluka boundary polygons currently available).
+
+3. SIX-TALUKA INTEGRATED SUMMARY (VILLAGES, EDUCATION & SANITATION)
+- Akkalkuwa: 193 villages (13 without matched school record) | Total schools: 411 | School Electricity Gap: 53.04% | School Internet Gap: 60.83% | School Road Gap: 16.06% | Sanitation Phase-I HH: 48,344 | Phase-II IHHL: 6,326
+- Akrani: 167 villages (79 without matched school record) | Total schools: 332 | School Electricity Gap: 64.16% | School Internet Gap: 86.45% | School Road Gap: 18.37% | Sanitation Phase-I HH: 27,682 | Phase-II IHHL: 3,847
+- Nandurbar: 155 villages (11 without matched school record) | Total schools: 380 | School Electricity Gap: 10.53% | School Internet Gap: 20.00% | School Road Gap: 1.05% | Sanitation Phase-I HH: 47,959 | Phase-II IHHL: 2,143
+- Nawapur: 165 villages (31 without matched school record) | Total schools: 373 | School Electricity Gap: 41.82% | School Internet Gap: 43.70% | School Road Gap: 1.34% | Sanitation Phase-I HH: 56,512 | Phase-II IHHL: 4,329
+- Shahada: 181 villages (15 without matched school record) | Total schools: 407 | School Electricity Gap: 13.27% | School Internet Gap: 39.56% | School Road Gap: 4.67% | Sanitation Phase-I HH: 62,857 | Phase-II IHHL: 2,800
+- Taloda: 94 villages (11 without matched school record) | Total schools: 196 | School Electricity Gap: 20.41% | School Internet Gap: 45.41% | School Road Gap: 8.67% | Sanitation Phase-I HH: 25,053 | Phase-II IHHL: 509
+
+4. KEY ANALYTICAL FINDINGS & METHODOLOGICAL LIMITATIONS
+- Akrani exhibits the highest school infrastructure gaps (64.16% electricity gap, 86.45% internet gap, 18.37% road gap) and the highest number of villages without matched school records (79 of 167).
+- Nandurbar taluka consistently records the lowest school facility gaps across all measured indicators.
+- Zero matched school records in a village dataset does not independently prove absence of nearby physical access.
+- Reported 100% sanitation figures reflect administrative reporting and do not verify daily household usage or maintenance.
+- Because administrative polygon boundaries and village coordinates are unavailable, road lengths cannot yet be split accurately by taluka.

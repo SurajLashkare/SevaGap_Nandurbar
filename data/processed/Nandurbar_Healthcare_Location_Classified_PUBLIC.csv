@@ -1,0 +1,17 @@
+﻿Sr_No,Hospital_Name,Location,Address_Original_First_Line,Pincode,provisional_location,latitude,longitude,has_coordinates,coordinate_review_flag
+18089,Kulkarni Hospital,"Kulkarni Hospita,Dongargaon Road, Shahada","Kulkarni Hospita,Dongargaon Road, Shahada",425409,Shahada,,,False,Missing coordinates
+18090,Radha Clinic,"Near Bus Stand, Shahada","Near Bus Stand, Shahada",425409,Shahada,21.5450142,74.4725287,True,Within preliminary range
+18091,Rukmini Accident And Maternity Clinic,"Juna Mohida Road, Near Swami Samartha Kendra, Shahada","Juna Mohida Road, Near Swami Samartha Kendra , Shahada",425409,Shahada,,,False,Missing coordinates
+18092,Shatayu Surgical and General Hospital,"J. B. Chambers Opposite Purushottam Market, Dondaicha Road,Shahada","J. B. Chambers Opposite Purushottam Market, Dondaicha Road,Shahada",425409,Shahada,,,False,Missing coordinates
+18093,Shreyas Accident And General Hospital,"Polot No. 15, Kashima Naga Nandurbar","Polot No. 15, Kashima Naga",425409,Nandurbar,,,False,Missing coordinates
+18094,Sudharshan Netralay,Dongargaon Road,Dongargaon Road,425409,Needs Verification,,,False,Missing coordinates
+18095,Sushrut Nursing Home,"Khetiya Road, Shahada Nandurbar","Khetiya Road, Shahada",425409,Shahada,21.5496742,74.4700214,True,Within preliminary range
+18096,Aadhar Clinic,"Plot No. 19, Raghuvir Nagar Khodai Mata Road Nandurbar","Plot No. 19, Raghuvir Nagar Khodai Mata Road",425412,Nandurbar,,,False,Missing coordinates
+18097,Kantalaxmi Shah Eye Hospital,"Hole Tarfe Haweli, Nandurbar",Hole Tarfe Haweli,425412,Nandurbar,,,False,Missing coordinates
+18098,Madhuram Eye Hospital,"Viral Vihar, Khodai Mataroad, Nandurbar","Viral Vihar, Khodai Mataroad",425412,Nandurbar,21.3695814,74.2525264,True,Within preliminary range
+18099,Nandurbar Hospital Pvt Ltd,"Dhule Road, Nandurbar",Dhule Road,425412,Nandurbar,21.3585725,74.2591852,True,Within preliminary range
+18100,Patel Surgical and Endoscopic Clinic,"25, Lokmanya Colony, Nandurbar","25, Lokmanya Colony",425412,Nandurbar,,,False,Missing coordinates
+18101,Shaishav Children Hospital,"27, Shri Ram Colony, Mohida Road, Shahaba, Nandurbar","27, Shri Ram Colony, Mohida Road, Shahaba",425412,Nandurbar,,,False,Missing coordinates
+18102,Suryakanta Eye Hospital,"Near Muncipal Council, Nandurbar",Near Muncipal Council,425412,Nandurbar,,,False,Missing coordinates
+18103,Vivekanand Hospital,"Desaipura Nandurbar, Tal","Desaipura Nandurbar, Tal",425412,Nandurbar,,,False,Missing coordinates
+18104,Children and General Hospital,"Manik Chowk, Near Hutatma Shirish Kumar Smarak,","Manik Chowk, Near Hutatma Shirish Kumar Smarak",425423,Needs Verification,,,False,Missing coordinates

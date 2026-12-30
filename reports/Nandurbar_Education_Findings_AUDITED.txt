@@ -1,0 +1,140 @@
+====================================================================================================
+SEVAGAP — NANDURBAR EDUCATION FINDINGS REPORT (AUDITED)
+====================================================================================================
+Generated: 2026-12-05 23:41:20
+District: Nandurbar, Maharashtra
+Administrative district LGD code: 486
+Source dataset: Nandurbar_Education_Cleaned.csv
+Source period in raw filenames: UDISE 2025-26
+
+1. DATASET OVERVIEW
+----------------------------------------------------------------------------------------------------
+Total cleaned school records: 2099
+Unique school identifiers: 2099
+Duplicate school identifiers: 0
+Rural school records: 1897
+Urban school records: 202
+Village-matched school records: 1897
+Urban records without village details: 202
+Unique village codes represented in education data: 795
+
+2. SCHOOL RECORDS AND FACILITY GAPS BY TALUKA
+----------------------------------------------------------------------------------------------------
+Gap percentage = records with a value other than code 1 / total school records.
+For electricity, code 3 means electricity is reported but not functional.
+
+   taluka  total_school_records  rural_records  urban_records  Electricity_available  Electricity_gap_pct  All-weather approachable road_available  All-weather approachable road_gap_pct  Ramps_available  Ramps_gap_pct  Library_available  Library_gap_pct  Playground_available  Playground_gap_pct  Internet_available  Internet_gap_pct
+Akkalkuwa                   411            411              0                    193                53.04                                      345                                  16.06              312          24.09                329            19.95                   263               36.01                 161             60.83
+   Akrani                   332            309             23                    119                64.16                                      271                                  18.37              253          23.80                281            15.36                   145               56.33                  45             86.45
+Nandurbar                   380            302             78                    340                10.53                                      376                                   1.05              378           0.53                348             8.42                   352                7.37                 304             20.00
+  Nawapur                   373            337             36                    217                41.82                                      368                                   1.34              350           6.17                350             6.17                   332               10.99                 210             43.70
+  Shahada                   407            367             40                    353                13.27                                      388                                   4.67              381           6.39                372             8.60                   342               15.97                 246             39.56
+   Taloda                   196            171             25                    156                20.41                                      179                                   8.67              183           6.63                178             9.18                   146               25.51                 107             45.41
+
+3. VILLAGE-LEVEL SCHOOL RECORD MATCHING
+----------------------------------------------------------------------------------------------------
+Total master village records: 955
+Unique village codes: 955
+Villages with matched school records: 795
+Villages without matched school records: 160
+Percentage without matched records: 16.75%
+
+   taluka  total_villages  villages_with_matched_records  villages_without_matched_records  percentage_without_matched_records
+Akkalkuwa             193                            180                                13                                6.74
+   Akrani             167                             88                                79                               47.31
+Nandurbar             155                            144                                11                                7.10
+  Nawapur             165                            134                                31                               18.79
+  Shahada             181                            166                                15                                8.29
+   Taloda              94                             83                                11                               11.70
+
+Interpretation: A village without a matched school record is not proof that the village has no school or no access to a nearby school.
+
+4. RURAL-URBAN SCHOOL INDICATOR COMPARISON
+----------------------------------------------------------------------------------------------------
+                    indicator  rural_available  rural_rate_pct  urban_available  urban_rate_pct
+                  Electricity             1194           62.94              184           91.09
+All-weather approachable road             1730           91.20              197           97.52
+                        Ramps             1670           88.03              187           92.57
+                      Library             1675           88.30              183           90.59
+                   Playground             1413           74.49              167           82.67
+                     Internet              927           48.87              146           72.28
+
+These percentages describe school records, not student-level access, school quality, capacity or actual service usage.
+
+5. RAINWATER HARVESTING INDICATOR
+----------------------------------------------------------------------------------------------------
+Raw-to-cleaned school-level reconciliation: 2,099 / 2,099 exact matches.
+Missing values: 0
+Code counts:
+  Code 1: 423 (20.15%)
+  Code 2: 1652 (78.70%)
+  Code 3: 24 (1.14%)
+Official meanings of codes 1, 2 and 3 were not independently confirmed. The audited codebook therefore preserves the codes without assigning unverified meanings.
+
+6. PLAYGROUND ALTERNATIVE ARRANGEMENT INDICATOR
+----------------------------------------------------------------------------------------------------
+Raw-to-cleaned school-level reconciliation: 2,099 / 2,099 exact matches.
+Cross-tabulation: playground_available versus playground_alt_yn
+playground_alt_yn       1    2     9
+playground_available                
+1                       0    0  1580
+2                     201  318     0
+
+Records with playground_alt_yn = 9: 1580
+Code 9 records also reporting playground_available = 1: 1580
+This is an exact conditional relationship in the cleaned dataset. The official UDISE label for code 9 remains unconfirmed.
+
+7. PACKAGED / BOTTLED WATER INDICATORS
+----------------------------------------------------------------------------------------------------
+pack_water_yn code counts:
+  Code 1: 51
+  Code 2: 2048
+pack_water_yn and pack_water_fun_yn identical across all records: True
+Both fields remain provisional in the audited codebook. Packaged/bottled water must not be interpreted as a complete measure of school drinking-water access.
+
+8. CODEBOOK VALIDATION
+----------------------------------------------------------------------------------------------------
+Audited codebook rows: 31
+Distinct documented indicators: 11
+Duplicate indicator-code definitions: 0
+Verification-status counts:
+  Verified: 21
+  Provisional - field structure inferred: 4
+  Raw-to-cleaned verified; meaning pending official source definition: 3
+  Raw-to-cleaned verified; conditional relationship verified; official label pending: 2
+  Raw-to-cleaned verified; 1,580/1,580 conditional matches; official label pending: 1
+
+9. DATA VALIDATION EVIDENCE
+----------------------------------------------------------------------------------------------------
+- Facility and Profile1 source files were reconciled using pseudocode.
+- Raw Facility and cleaned school records matched for the two audited indicators.
+- The two exceptional Pune Region block records were retained based on LGD village matching.
+- The 955-village education summary was independently reconstructed and reconciled.
+- Village identifiers were checked against the Maharashtra LGD village master.
+- The 160 villages with zero matched school records were independently validated.
+- No duplicate village codes were found in the 955-village master.
+
+10. METHODOLOGICAL LIMITATIONS
+----------------------------------------------------------------------------------------------------
+- School records are not equivalent to student enrolment or population coverage.
+- The 202 urban school records do not have village-level identifiers.
+- Zero matched school records do not prove absence of schools or nearby access.
+- Facility indicators describe reported infrastructure, not functionality or service quality unless explicitly encoded.
+- Packaged/bottled water is not a complete drinking-water access indicator.
+- Official meanings for rainwater harvesting and playground alternative codes remain unconfirmed.
+- The analysis does not establish walking distance, travel time or actual school accessibility.
+- Findings are based on the supplied UDISE 2025-26 source files and the cleaned Nandurbar subset.
+
+11. SOURCE FILES
+----------------------------------------------------------------------------------------------------
+data/raw/UDISE_Facility_Maharashtra_2025_26_Raw.csv
+data/raw/UDISE_Profile1_Maharashtra_2025_26_Raw.csv
+data/processed/Nandurbar_Education_Cleaned.csv
+data/processed/Nandurbar_Village_Education_Summary.csv
+data/processed/Nandurbar_Education_Facility_Gap_By_Taluka.csv
+data/processed/Nandurbar_Education_Facility_Summary_By_Taluka.csv
+documentation/Nandurbar_Education_Indicator_Codebook_AUDITED.csv
+
+====================================================================================================
+END OF AUDITED EDUCATION FINDINGS REPORT
+====================================================================================================

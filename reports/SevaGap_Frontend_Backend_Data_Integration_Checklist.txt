@@ -1,0 +1,54 @@
+SEVAGAP – FRONTEND/BACKEND DATA INTEGRATION CHECKLIST
+
+Primary data source:
+reports/SevaGap_Backend_Frontend_Handoff_Bundle.json
+
+Supporting CSV files:
+- data/processed/Nandurbar_Village_Education_Summary.csv
+- data/processed/Nandurbar_Six_Taluka_Relative_Gap_Index.csv
+- data/processed/Nandurbar_Healthcare_Road_Proximity.csv
+- data/processed/Nandurbar_Road_Length_Summary_By_Category.csv
+- reports/SevaGap_Backend_Frontend_Schema_Dictionary.csv
+
+RECOMMENDED MVP TESTS
+
+1. District overview
+[ ] Show Nandurbar and 6 talukas.
+[ ] Show village count (955).
+[ ] Show service-data scope/limitations.
+
+2. Taluka comparison
+[ ] Display six talukas and Relative Gap Index.
+[ ] Show project priority tier.
+[ ] Clearly label index as education-related and relative (four indicators only).
+
+3. Village explorer
+[ ] Search/filter by taluka and village.
+[ ] Display village code, English/local name and matched school count.
+[ ] Label no matched record as 'no matched record', not 'no school/access'.
+
+4. Healthcare
+[ ] Display only the 4 mapped facilities in the mapped-facility layer.
+[ ] Show road proximity as approximate and preliminary.
+[ ] Do not imply the 4 mapped facilities represent all district facilities.
+[ ] Interpret healthcare_taluka_assigned_records=0 as no healthcare records assigned to individual talukas, not as absence of healthcare facilities. The district dataset contains 16 records, of which 4 have coordinates for preliminary road-proximity analysis.
+
+5. Transportation
+[ ] Display road category summary and district network only.
+[ ] Verified total road length from raw OSM records: 2,501.46 km (7,434 segments).
+[ ] Note that OSM roads are not an independently verified official inventory and are not allocated by taluka.
+
+6. Sanitation and water
+[ ] Display sanitation as administrative reported coverage.
+[ ] Display drinking water as district-level context only.
+[ ] Do not claim independently verified use/access or village-level coverage.
+
+7. Data consistency
+[ ] JSON loads without errors.
+[ ] CSV and JSON taluka rankings agree.
+[ ] Village list has 955 records.
+[ ] No unsupported taluka-level healthcare, water or road scores are invented.
+[ ] Include data limitations in relevant screen/API notes.
+
+NOTE:
+This is an integration checklist, not proof that frontend/backend features have already been implemented.

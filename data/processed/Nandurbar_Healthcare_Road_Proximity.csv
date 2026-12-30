@@ -1,0 +1,5 @@
+Hospital_Name,provisional_location,Pincode,latitude,longitude,coordinate_review_flag,approx_nearest_road_km,nearest_road_class
+Radha Clinic,Shahada,425409,21.5450142,74.4725287,Within preliminary range,11.5083,Village road
+Sushrut Nursing Home,Shahada,425409,21.5496742,74.4700214,Within preliminary range,11.9404,Village road
+Madhuram Eye Hospital,Nandurbar,425412,21.3695814,74.2525264,Within preliminary range,0.0009,Village road
+Nandurbar Hospital Pvt Ltd,Nandurbar,425412,21.3585725,74.2591852,Within preliminary range,0.0073,Village road

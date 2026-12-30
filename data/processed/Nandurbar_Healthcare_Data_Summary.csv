@@ -1,0 +1,8 @@
+Indicator,Value
+Total Hospital Records,16.0
+Records With Coordinates,4.0
+Records Without Coordinates,12.0
+Records Outside Preliminary Range,0.0
+Records With Shared Coordinates,0.0
+Coordinate Availability (%),25.0
+Missing Coordinates (%),75.0

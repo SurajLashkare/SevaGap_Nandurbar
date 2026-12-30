@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+backend/venv/
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+dist-ssr/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Large raw datasets (kept locally)
+data/raw/UDISE_Enrollment1_Maharashtra_2025_26_Raw.csv
+data/raw/UDISE_Enrollment2_Maharashtra_2025_26_Raw.csv
+
+# Local backup copies (keep on computer, exclude from GitHub)
+*_before_render_*.py
+*_before_render_*.jsx
+*_before_cors_fix_*.py
+Guidelines for filling DCF 2025-26.pdf
+
+# Older frontend backups
+frontend/backup_*/
+frontend/src/*_before_*.jsx
+frontend/src/*_before_*.css
+
+# Older notebook versions
+notebooks/*BEFORE*.ipynb
+
+# Older dataset and report backups
+data/processed/*BACKUP*
+data/processed/*BEFORE*
+reports/*BACKUP*
+reports/*BEFORE*
+reports/SevaGap_Backend_Frontend_Handoff_Bundle.json
+data/raw/hospital_directory.csv
+
+# Private healthcare source and review files
+data/processed/Nandurbar_Healthcare_Validated.csv
+data/processed/Nandurbar_Healthcare_Location_Classified.csv
+data/processed/Nandurbar_Healthcare_Raw_Filtered.csv
+data/processed/Nandurbar_Healthcare_Location_Review.csv
+data/processed/Nandurbar_Healthcare_Address_Review.csv
+notebooks/01_Nandurbar_Data_Inventory.ipynb

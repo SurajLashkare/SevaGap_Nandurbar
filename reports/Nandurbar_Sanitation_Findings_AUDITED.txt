@@ -1,0 +1,99 @@
+SEVAGAP — NANDURBAR DISTRICT SANITATION DATA AUDIT
+==================================================
+
+1. DATASET OVERVIEW
+-------------------
+Geographic coverage: Six talukas of Nandurbar district.
+
+Raw source:
+- File: data/raw/Nandurbar.xlsx
+- Worksheet: Report
+- Worksheet dimensions: 11 rows x 14 columns
+- Contains six taluka records, a district total, and header/metadata rows.
+
+Processed datasets:
+- Nandurbar_Sanitation_Block_Data_Extracted.csv: 6 rows x 14 columns.
+- Nandurbar_Sanitation_Summary_By_Block.csv: 6 rows x 8 columns.
+- Nandurbar_Sanitation_Summary_By_Taluka.csv: 6 rows x 12 columns.
+
+All three processed datasets were inspected and contained zero missing
+values and zero duplicate rows.
+
+The earlier findings report incorrectly stated that the dataset had
+18 columns. The raw worksheet and extracted dataset contain 14 columns.
+
+2. INDEPENDENT CALCULATION VERIFICATION
+---------------------------------------
+All calculations were independently checked against the raw workbook.
+
+- Phase-I recalculation differences: zero for all six talukas and
+  the district total.
+- Phase-II IHHL differences: zero for all six talukas and
+  the district total.
+- Combined household calculation differences: zero for all
+  six talukas and the district total.
+
+All six talukas report 100% Phase-I coverage and 100% Phase-II
+IHHL coverage in the source dataset.
+
+3. DISTRICT-LEVEL FIGURES
+-------------------------
+Phase-I:
+- Total households: 268,407
+- Already with toilet: 61,458
+- Earlier IHHL reports (Before SBM and After BLS): 9,911
+- IHHL reported in Phase-I: 194,987
+- Households accessing community toilets: 2,051
+- Total reported Phase-I coverage: 268,407
+
+Phase-II:
+- Total households: 19,954
+- IHHL reported in Phase-II: 19,954
+
+Self-funded:
+- Self-funded IHHLs: 2
+- Both are reported in Shahada.
+
+Combined:
+- Total households including self-funded: 288,363
+- Reported combined coverage: 288,363
+- Combined calculation difference: zero
+
+4. IMPORTANT DATA INTERPRETATION
+--------------------------------
+Phase-I coverage is a composite administrative figure. Its calculation
+includes households accessing community toilets. Therefore, 100%
+reported Phase-I coverage must not be interpreted as proof that every
+household has an individual toilet.
+
+The reported Phase-II IHHL coverage is 100% in the administrative
+dataset. This does not independently establish that every toilet is
+functional, accessible, maintained, or regularly used.
+
+5. DATA LIMITATIONS
+-------------------
+- Data is available at taluka/block level, not village level.
+- No village-level sanitation distribution can be established from
+  these records.
+- Toilet functionality and maintenance are not independently verified.
+- Actual usage information is unavailable.
+- Household-level accessibility cannot be determined.
+- Administrative coverage figures should not be treated as direct
+  measurements of sanitation service quality.
+
+6. AUDIT CONCLUSION
+------------------
+The raw workbook and processed sanitation datasets are structurally
+consistent with the audited dimensions described above.
+
+Independent recalculation confirms the reported Phase-I, Phase-II,
+and combined household totals for all six talukas and the district.
+
+The data reports 100% administrative coverage for both phases.
+However, this does not establish individual toilet ownership,
+functionality, actual usage, or village-level accessibility.
+
+Additional village-level and toilet-functionality information would
+be required for a more complete assessment of sanitation accessibility.
+
+Audit status: CALCULATION CHECKS PASSED

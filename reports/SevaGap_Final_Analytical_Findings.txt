@@ -1,0 +1,90 @@
+SEVAGAP – NANDURBAR DISTRICT
+FINAL ANALYTICAL FINDINGS (DATA-BOUNDED MVP)
+Prepared from the project ZIP's existing processed data and integration report.
+
+1. DISTRICT BASELINE
+- District: Nandurbar, Maharashtra (LGD Code 486)
+- Talukas: Akkalkuwa, Akrani, Nandurbar, Nawapur, Shahada, Taloda
+- Village master: 955 unique villages
+
+2. EDUCATION DATA COVERAGE
+- Education dataset: 2,099 records
+- 1,897 records matched to 795 villages
+- 160 villages have no matched school record in the current matching dataset
+- 202 urban records lack village-code details
+Interpretation: unmatched village records are a data-matching result and do not independently establish absence of schools or access.
+
+3. RELATIVE EDUCATION GAP INDEX
+The existing index averages four equally weighted Min-Max normalized indicators across the six talukas:
+(a) percentage of villages without matched school records,
+(b) school electricity gap percentage,
+(c) school internet gap percentage, and
+(d) school road gap percentage.
+This is a relative, project-defined education/village-matching gap index, not an official deprivation score and not a full multi-service accessibility score.
+
+Rank 1 – Akrani: 1.0000 (High; project threshold)
+Rank 2 – Akkalkuwa: 0.5684 (High; project threshold)
+Rank 3 – Nawapur: 0.3135 (Moderate; project threshold)
+Rank 4 – Taloda: 0.2822 (Moderate; project threshold)
+Rank 5 – Shahada: 0.1482 (Lower; project threshold)
+Rank 6 – Nandurbar: 0.0022 (Lower; project threshold)
+
+4. TALUKA FINDINGS
+Akrani:
+- 167 villages; 79 villages have no matched school record (47.31%)
+- School electricity gap: 64.16%; internet gap: 86.45%; road gap: 18.37%
+- Highest measured relative gap index among the six talukas.
+
+Akkalkuwa:
+- 193 villages; 13 villages have no matched school record (6.74%)
+- School electricity gap: 53.04%; internet gap: 60.83%; road gap: 16.06%
+- Second-highest measured relative gap index.
+
+Nawapur:
+- 165 villages; 31 villages have no matched school record (18.79%)
+- School electricity gap: 41.82%; internet gap: 43.70%; road gap: 1.34%
+- Moderate index tier under the project's current thresholds.
+
+Taloda:
+- 94 villages; 11 villages have no matched school record (11.70%)
+- School electricity gap: 20.41%; internet gap: 45.41%; road gap: 8.67%
+- Moderate index tier under the project's current thresholds.
+
+Shahada:
+- 181 villages; 15 villages have no matched school record (8.29%)
+- School electricity gap: 13.27%; internet gap: 39.56%; road gap: 4.67%
+- Lower index tier under the project's current thresholds.
+
+Nandurbar:
+- 155 villages; 11 villages have no matched school record (7.10%)
+- School electricity gap: 10.53%; internet gap: 20.00%; road gap: 1.05%
+- Lowest measured relative gap index in this comparison.
+
+5. OTHER PUBLIC-SERVICE DATA – COVERAGE AND LIMITATIONS
+Healthcare:
+- 16 validated records in the district dataset, 4 with valid coordinates (reported as 2 in Nandurbar and 2 in Shahada), 12 without coordinates.
+- Current data does not support complete taluka-level healthcare accessibility measurement. The four mapped points and proximity analysis are partial.
+
+Sanitation:
+- Six taluka/block records are available with reported Phase-I and Phase-II IHHL coverage.
+- Administrative reported coverage values, including reported 100% figures in the processed summary, should not be interpreted as independently verified household use, functionality or maintenance.
+
+Drinking water:
+- District-level summary covers 3,009 habitations and 361,645 households; approximately 68.65% reported connection/household coverage in the source summary.
+- The available summary does not provide reliable village/taluka disaggregation in the current project outputs.
+
+Transportation:
+- 7,434 OpenStreetMap-derived road geometries; latest road category summary total: 2,501.49 km.
+- OSM-derived network is not an independently verified official inventory.
+- Road length cannot currently be reliably allocated by taluka/village because the project lacks suitable official boundary polygons for this spatial operation.
+
+6. PROJECT INTERPRETATION
+The strongest measured education-related relative gaps are in Akrani and Akkalkuwa. Nawapur and Taloda fall in the project's moderate tier. Shahada and Nandurbar fall in the lower tier based on the four selected indicators and the current thresholds.
+This ranking should be used as an analytical prioritization aid, not as a definitive statement of overall public-service access. Other modules are presented as context where spatial granularity or validation is insufficient.
+
+7. RECOMMENDED MVP PRESENTATION
+- Show the six-taluka relative education gap ranking and its four indicators.
+- Present sanitation and water at their available administrative/district granularity.
+- Present healthcare mapping as partial, with coordinate limitations.
+- Present transportation as a district road-network overview, not a taluka road-access score.
+- Label all data limitations clearly.

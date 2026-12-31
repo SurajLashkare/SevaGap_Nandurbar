@@ -1,4 +1,3 @@
-```python
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -125,4 +124,3 @@ app.include_router(
     prefix="/api/transportation",
     tags=["Transportation"]
 )
-```
